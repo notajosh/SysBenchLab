@@ -722,8 +722,8 @@ void printLabStats(ListPC LPC, ListSW LSW, ListRel LR){
     printLine('=', 52);
     cout << "  LAB INVENTORY SUMMARY" << endl;
     printLine('=', 52);
-    cout << "  " << padRight("Total PCs", 25) << ": " << totalPC << endl;
-    cout << "  " << padRight("Total Software", 25) << ": " << totalSW << endl;
+    cout << "  " << padRight("Total PCs:", 25) << ": " << totalPC << endl;
+    cout << "  " << padRight("Total Software:", 25) << ": " << totalSW << endl;
     cout << "  " << padRight("Total Installations", 25) << ": " << totalRel << endl;
 
     if (maxPC != nullptr){
