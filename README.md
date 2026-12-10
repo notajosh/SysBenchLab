@@ -102,6 +102,6 @@ Make sure your computer has a **C++ compiler** with C++11 support (such as GCC/M
 ---
 
 ## 🧑‍💻 Developers
-* Joshua Prasetyo Sadewo Paundu (NIM)
-* Name 2 (NIM)
-* Name 3 (NIM)
+* Joshua Prasetyo Sadewo Paundu (103012530050)
+* Suryo Kusumo (103012530063)
+* Satria Bisma Bagaskara (103012500110)
